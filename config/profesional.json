@@ -1,35 +1,99 @@
 {
-  "nombre": "Alex Martínez",
+  "nombre": "Adrián Méndez",
   "iniciales": "AM",
-  "profesion": "Consultor y profesional independiente",
-  "etiqueta": "PORTFOLIO / CURRÍCULUM DIGITAL",
-  "descripcion": "Acompaño a personas y organizaciones con soluciones prácticas, atención personalizada y compromiso con los resultados.",
-  "ubicacion": "Argentina · Atención presencial y remota",
-  "biografia": "Soy un profesional orientado a resolver desafíos concretos, combinando experiencia, formación continua y un trato cercano. En este espacio comparto mi trayectoria, especialidades y algunos de mis trabajos más representativos.",
-  "foto": "",
-  "cv": "",
+  "profesion": "Arquitecto",
+  "etiqueta": "PORTFOLIO PROFESIONAL",
+  "descripcion": "Diseño espacios que integran funcionalidad, estética y sostenibilidad.",
+  "ubicacion": "Argentina · Disponible para nuevos proyectos",
+  "biografia": "Soy arquitecto especializado en diseño residencial, comercial y planificación de espacios. Mi trabajo busca transformar las necesidades de cada cliente en soluciones arquitectónicas funcionales, innovadoras y comprometidas con el entorno.",
+  "foto": "assets/img/perfil/adrian.webp",
+  "cv": "assets/cv.pdf",
   "color": "#2563eb",
-  "mensaje_contacto": "¿Tenés una propuesta o querés conocer más sobre mi trabajo? Escribime.",
+  "frase_destacada": "transforma espacios.",
+  "mensaje_contacto": "Este portfolio es una demostración comercial de GM.DEV. La identidad, trayectoria y proyectos presentados son ficticios.",
+  "aviso_demostracion": "Demostración comercial · Identidad y proyectos ficticios",
+  "mostrar_creditos": true,
   "experiencia": [
-    {"periodo":"2023 — Actualidad","cargo":"Consultor independiente","organizacion":"Actividad profesional","descripcion":"Asesoramiento y ejecución de proyectos personalizados para clientes."},
-    {"periodo":"2020 — 2023","cargo":"Especialista de área","organizacion":"Organización de ejemplo","descripcion":"Coordinación de tareas, seguimiento de objetivos y mejora de procesos."}
+    {
+      "periodo": "2022 - Actualidad",
+      "cargo": "Arquitecto independiente",
+      "organizacion": "Estudio Méndez (ficticio)",
+      "descripcion": "Diseño de proyectos residenciales y comerciales, elaboración de documentación técnica y planificación de obras."
+    },
+    {
+      "periodo": "2018 - 2022",
+      "cargo": "Arquitecto proyectista",
+      "organizacion": "Estudio Horizonte (ficticio)",
+      "descripcion": "Desarrollo de anteproyectos, modelado tridimensional y propuestas de diseño arquitectónico."
+    }
   ],
   "formacion": [
-    {"tipo":"ESTUDIOS","titulo":"Formación superior en el área","institucion":"Institución educativa · 2020"},
-    {"tipo":"CERTIFICACIÓN","titulo":"Especialización profesional","institucion":"Entidad certificadora · 2022"},
-    {"tipo":"ACTUALIZACIÓN","titulo":"Capacitación continua","institucion":"Cursos y seminarios · 2024"}
+    {
+      "tipo": "Formación universitaria",
+      "titulo": "Arquitectura",
+      "institucion": "Universidad Metropolitana del Sur (ficticia)"
+    },
+    {
+      "tipo": "Especialización",
+      "titulo": "Arquitectura sostenible",
+      "institucion": "Instituto Horizonte (ficticio)"
+    },
+    {
+      "tipo": "Capacitación",
+      "titulo": "Modelado y visualización arquitectónica 3D",
+      "institucion": "Centro de Diseño Austral (ficticio)"
+    }
   ],
-  "habilidades": ["Gestión de proyectos","Comunicación","Resolución de problemas","Atención al cliente","Trabajo en equipo","Planificación"],
+  "habilidades": [
+    "Diseño arquitectónico",
+    "AutoCAD",
+    "Revit",
+    "SketchUp",
+    "Modelado 3D",
+    "Planificación de obras",
+    "Arquitectura sostenible",
+    "Diseño de interiores"
+  ],
   "proyectos": [
-    {"categoria":"PROYECTO DESTACADO","titulo":"Proyecto de transformación","descripcion":"Mejora de un proceso mediante un enfoque práctico y medible.","url":""},
-    {"categoria":"CASO DE TRABAJO","titulo":"Asesoramiento profesional","descripcion":"Solución adaptada a una necesidad concreta del cliente.","url":""},
-    {"categoria":"COLABORACIÓN","titulo":"Trabajo interdisciplinario","descripcion":"Coordinación con otros especialistas para alcanzar resultados.","url":""}
+    {
+      "categoria": "Arquitectura residencial",
+      "titulo": "Residencia Horizonte",
+      "descripcion": "Proyecto conceptual de una vivienda contemporánea que integra materiales naturales, iluminación y espacios abiertos.",
+      "imagen": "assets/img/proyectos/residencia-horizonte.webp",
+      "url": ""
+    },
+    {
+      "categoria": "Arquitectura comercial",
+      "titulo": "Espacio Nexo",
+      "descripcion": "Propuesta conceptual de oficinas modernas orientadas al bienestar y al trabajo colaborativo.",
+      "imagen": "assets/img/proyectos/espacio-nexo.webp",
+      "url": ""
+    },
+    {
+      "categoria": "Arquitectura sostenible",
+      "titulo": "Refugio Austral",
+      "descripcion": "Diseño conceptual de una vivienda de montaña adaptada al clima y al paisaje patagónico.",
+      "imagen": "assets/img/proyectos/refugio-austral.webp",
+      "url": ""
+    },
+    {
+      "categoria": "Diseño de interiores",
+      "titulo": "Proyecto Áurea",
+      "descripcion": "Propuesta conceptual de renovación de interiores mediante materiales cálidos y distribución funcional.",
+      "imagen": "assets/img/proyectos/proyecto-aurea.webp",
+      "url": ""
+    }
   ],
   "contacto": {
-    "email": "alex@example.com",
+    "email": "adrian@example.com",
     "whatsapp": "",
     "linkedin": "",
     "sitio": ""
   },
-  "secciones": {"experiencia":true,"formacion":true,"habilidades":true,"proyectos":true}
+  "secciones": {
+    "experiencia": true,
+    "formacion": true,
+    "habilidades": true,
+    "proyectos": true
+  }
 }

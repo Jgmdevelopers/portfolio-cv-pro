@@ -1,63 +1,146 @@
-# Portfolio CV Pro — MVP v1.0
 
-Plantilla estática, profesional, responsive y personalizable para CV/portfolio individuales.
+# Portfolio CV Pro
 
-## Requisitos
-- Navegador moderno
-- Python 3 (solo para servidor local) o extensión Live Server de VS Code
-- Git para versionar/publicar
+**Producto digital de GM.DEV | v1.0.0**
+
+Plantilla estática, profesional, responsive y configurable
+para currículums digitales, portfolios y perfiles laborales.
+
+## Público objetivo
+
+- Profesionales titulados.
+- Trabajadores de oficio.
+- Trabajadores independientes.
+- Estudiantes.
+- Personas que buscan empleo.
+- Emprendedores.
+
+## Características
+
+- Identidad profesional configurable mediante JSON.
+- Fotografía opcional con alternativa de iniciales.
+- Experiencia laboral, formación y habilidades.
+- Proyectos con imágenes opcionales.
+- Currículum PDF descargable.
+- Secciones y navegación dinámicas.
+- Numeración automática de secciones visibles.
+- Modo claro y oscuro con persistencia local.
+- Diseño responsive.
+- Contacto configurable.
+- Validación de protocolos y enlaces.
+- Imágenes optimizadas en WebP.
+- Aviso de demostración y créditos configurables.
+
+## Tecnologías
+
+- HTML5.
+- CSS3.
+- JavaScript vanilla.
+- JSON.
+- Git y GitHub Pages.
+
+No requiere backend, base de datos ni dependencias
+de producción externas.
 
 ## Ejecución local
+
+Requisitos de desarrollo:
+
+- Python 3.
+- Node.js.
+- Git.
+- Navegador moderno.
+
+Desde el directorio del proyecto:
+
 ```bash
-cd portfolio-cv-pro
-python -m http.server 5500
+python -m http.server 5501 --bind 127.0.0.1
 ```
-Visitar http://localhost:5500. **No abrir index.html con file://** porque `fetch` del JSON requiere HTTP.
 
-## Personalizar
-1. Editar `config/profesional.json` con los datos autorizados del cliente.
-2. Definir `foto` con una ruta relativa, por ejemplo `assets/img/perfil.jpg`, y guardar la foto en esa ubicación.
-3. Para habilitar "Descargar CV", guardar el PDF autorizado en `assets/cv.pdf` y configurar `"cv": "assets/cv.pdf"`.
-4. Modificar `color` con un color hexadecimal válido (por ejemplo `#2563eb`).
-5. Completar `contacto`: WhatsApp como código de país + número, solo dígitos, por ejemplo `549...` (sin `+`).
-6. Poner una sección en `false` en `secciones` para ocultarla. Si no tiene elementos, se oculta automáticamente.
-7. Probar en móvil y desktop, verificar enlaces, foto, ortografía y autorización de publicación de datos personales.
+Ingresar a http://127.0.0.1:5501/
 
-Los nombres, textos y proyectos del JSON son **ficticios** y deben reemplazarse antes de entregar al cliente. El correo `example.com` no es real.
+No abrir index.html mediante file:// porque la carga
+del archivo JSON requiere un servidor HTTP.
 
-## Publicar en GitHub Pages
-1. Crear repositorio para el sitio del cliente (si se usa el plan gratuito, repositorio público).
-2. Hacer commit y push a `main`.
-3. En **Settings → Pages → Build and deployment**, elegir **Deploy from a branch**, `main`, `/ (root)`.
-4. Esperar que GitHub muestre la URL. No es necesario configurar Actions para esta versión sin build.
-5. Si se conecta dominio propio, configurarlo también en GitHub Pages y el DNS del proveedor.
+## Personalización
 
-**Importante:** el repositorio de la plantilla base puede ser privado; no incluir información sensible ni material sin permiso en el repo publicado de cada cliente. GitHub Pages sirve contenido público; no es un almacén privado de CVs.
+Editar config/profesional.json para definir:
+
+- Identidad, profesión u oficio.
+- Descripción y biografía.
+- Fotografía y color principal.
+- Trayectoria laboral y formación.
+- Habilidades y proyectos.
+- Canales de contacto.
+- Currículum descargable.
+- Visibilidad de secciones.
+- Aviso de demostración y créditos.
+
+Las secciones vacías o deshabilitadas se ocultan
+automáticamente junto con sus enlaces de navegación.
+
+Las fotografías y el CV son opcionales.
+
+## Validaciones
+
+```bash
+node tests/validar-config.mjs
+node --check assets/js/app.js
+git diff --check HEAD
+```
+
+Complementar con pruebas manuales de navegación,
+responsive, accesibilidad, enlaces y descarga del CV.
+
+## Demostración comercial
+
+El perfil de Adrián Méndez, arquitecto, constituye
+una identidad ficticia creada para demostrar el producto.
+
+La trayectoria, instituciones y proyectos presentados
+son ejemplos demostrativos.
+
+El correo example.com no corresponde a un canal
+real de atención.
+
+## Privacidad
+
+La configuración JSON y los recursos publicados
+son accesibles públicamente.
+
+No almacenar credenciales, información confidencial
+ni datos personales sin autorización.
+
+Cada sitio de cliente debe contar con su propia
+configuración y publicación independiente.
+
+## Publicación
+
+La aplicación puede publicarse mediante GitHub Pages
+utilizando una rama previamente revisada.
+
+Antes de publicar:
+
+1. Validar el contenido.
+2. Revisar recursos e historial Git.
+3. Ejecutar las pruebas de aceptación.
+4. Consolidar la versión.
+5. Configurar GitHub Pages.
+6. Verificar la URL HTTPS y todos los recursos.
 
 ## Estructura
-- `index.html`: semántica de la página
-- `assets/css/styles.css`: diseño y breakpoints
-- `assets/js/app.js`: render seguro de datos + tema + menú
-- `config/profesional.json`: configuración por cliente
-- `docs/ARQUITECTURA.md`: alcance, diseño, criterios de aceptación y roadmap
-- `tests/validar-config.mjs`: chequeo simple de configuración con Node.js
 
-## Criterios de entrega
-- JSON válido, sin datos ficticios pendientes
-- Todos los enlaces funcionan
-- CV se descarga si está configurado; si no, no aparece el botón
-- Foto propia o iniciales si no hay foto
-- Navegación móvil y cambio de tema funcionan
-- Sin errores en consola ni contenido desbordado a 360px
-- Publicación aprobada por cliente
+- index.html: estructura de la página.
+- assets/css/: estilos.
+- assets/js/: lógica de presentación.
+- assets/img/: recursos gráficos.
+- assets/cv.pdf: CV demostrativo.
+- config/: configuración profesional.
+- docs/: documentación técnica.
+- tests/: validaciones.
 
-## Git sugerido
-```bash
-git init
-git checkout -b main
-git add .
-git commit -m "feat: crear MVP portfolio cv pro"
-git checkout -b feat/primer-cliente
-```
+## Desarrollo
 
-El archivo `.nojekyll` permite servir el sitio estático sin Jekyll en GitHub Pages.
+Producto desarrollado por GM.DEV.
+
+https://jgmdevelopers.github.io/

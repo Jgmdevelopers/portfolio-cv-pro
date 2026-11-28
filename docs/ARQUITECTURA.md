@@ -4,7 +4,7 @@
 Producto repetible para crear portfolios profesionales individuales sin backend en la primera fase.
 
 ## Actores
-- Operador GM Tecnología: configura y publica un sitio por cliente.
+- Operador GM.DEV: configura, valida y publica un sitio independiente por cliente.
 - Profesional cliente: aprueba textos, imágenes y alcance de datos publicados.
 - Visitante: consulta trayectoria y se comunica.
 
@@ -47,6 +47,33 @@ Producto repetible para crear portfolios profesionales individuales sin backend 
 - No se garantiza posicionamiento SEO; se requiere contenido real, dominio, metadatos individuales y pruebas posteriores.
 
 ## Roadmap
-- v1.1: foto e imágenes por proyecto, variantes de diseño, OG/social cards, favicon, sitemap, pruebas automatizadas de navegador.
-- v1.2: CLI/validador completo de personalización, generador de PDFs y paquete de entrega reproducible.
-- v2: panel autogestionable solo si el negocio valida demanda recurrente.
+
+### v1.0.0 — Primera versión comercial
+
+- Identidad profesional configurable.
+- Fotografía e imágenes de proyectos opcionales.
+- Currículum PDF descargable.
+- Secciones y numeración dinámicas.
+- Navegación responsive.
+- Modo claro y oscuro.
+- Validación de enlaces.
+- Favicon y recursos optimizados.
+- Aviso comercial y créditos configurables.
+
+### v1.1 — Mejoras futuras
+
+- Variantes de diseño.
+- Metadatos Open Graph.
+- Sitemap.
+- Pruebas automatizadas de navegador.
+
+### v1.2 — Herramientas de personalización
+
+- Validador avanzado de configuración.
+- Herramientas para generar paquetes de entrega.
+- Evaluación de generación de currículums PDF.
+
+### v2 — Evolución condicionada
+
+Evaluar funcionalidades autogestionables únicamente
+si existe demanda comercial comprobada.
